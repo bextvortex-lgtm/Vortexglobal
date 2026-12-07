@@ -125,32 +125,21 @@ header {
 .logo {
   display: flex;
   align-items: center;
-  gap: 10px;
-  font-family: 'Manrope', sans-serif;
-  font-size: 20px;
-  font-weight: 800;
-  letter-spacing: -.8px;
+  text-decoration: none;
 }
 
-.logo-icon {
-  width: 39px;
-  height: 39px;
-  display: grid;
-  place-items: center;
-  background: var(--purple);
-  color: white;
-  border-radius: 12px;
-  font-size: 23px;
-  font-weight: 800;
-}
-
-.logo small {
+.logo img {
+  width: 210px;
+  height: auto;
+  object-fit: contain;
   display: block;
-  color: var(--purple);
-  font-size: 9px;
-  letter-spacing: 2.5px;
-  line-height: 1.2;
 }
+
+@media(max-width: 700px) {
+  .logo img {
+    width: 175px;
+  }
+  
 
 .nav-links {
   display: flex;
@@ -1001,11 +990,8 @@ footer a:hover {
   <div class="container nav">
 
     <a href="#home" class="logo">
-      <span class="logo-icon">V</span>
-      <span>
-        VORTEX
-        <small>GLOBAL SERVICES</small>
-      </span>
+      <img src="vortex-global-logo-cropped.png" alt="Vortex Global Services">
+  
     </a>
 
     <button class="menu-toggle" id="menuToggle"
@@ -1561,11 +1547,7 @@ footer a:hover {
 
       <div class="footer-brand">
         <a href="#home" class="logo">
-          <span class="logo-icon">V</span>
-          <span>
-            VORTEX
-            <small>GLOBAL SERVICES</small>
-          </span>
+          <img src="vortex-global-logo-cropped.png" alt="Vortex Global Services">
         </a>
 
         <p>
