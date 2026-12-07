@@ -1,1 +1,1717 @@
 
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="description" content="Vortex Global Services - Website design, professional video production and digital marketing solutions that grow your brand.">
+<meta name="theme-color" content="#ffffff">
+<title>Vortex Global Services | Creative Digital Solutions</title>
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700;800&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+
+<style>
+:root {
+  --purple: #7138db;
+  --purple-dark: #5421b6;
+  --purple-light: #f3edff;
+  --dark: #171323;
+  --text: #625d6e;
+  --white: #ffffff;
+  --bg: #fbfaff;
+  --border: #ece8f3;
+  --shadow: 0 15px 45px rgba(49,25,91,.08);
+}
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
+  scroll-padding-top: 85px;
+}
+
+body {
+  font-family: 'DM Sans', sans-serif;
+  color: var(--dark);
+  background: var(--white);
+  line-height: 1.7;
+  overflow-x: hidden;
+}
+
+a {
+  text-decoration: none;
+  color: inherit;
+}
+
+button, input, textarea, select {
+  font: inherit;
+}
+
+img {
+  display: block;
+  width: 100%;
+  object-fit: cover;
+}
+
+.container {
+  width: min(1160px, 90%);
+  margin: auto;
+}
+
+.section {
+  padding: 100px 0;
+}
+
+.section-tag {
+  display: inline-block;
+  color: var(--purple);
+  background: var(--purple-light);
+  padding: 7px 15px;
+  border-radius: 30px;
+  font-size: 12px;
+  font-weight: 800;
+  letter-spacing: 1px;
+  text-transform: uppercase;
+  margin-bottom: 17px;
+}
+
+.section-heading {
+  font-family: 'Manrope', sans-serif;
+  font-size: clamp(30px, 4vw, 43px);
+  line-height: 1.2;
+  font-weight: 800;
+  letter-spacing: -1.5px;
+}
+
+.section-description {
+  color: var(--text);
+  max-width: 580px;
+  margin-top: 15px;
+}
+
+.purple {
+  color: var(--purple);
+}
+
+/* NAVIGATION */
+
+header {
+  height: 82px;
+  position: fixed;
+  width: 100%;
+  top: 0;
+  left: 0;
+  z-index: 1000;
+  background: rgba(255,255,255,.94);
+  backdrop-filter: blur(15px);
+  border-bottom: 1px solid rgba(236,232,243,.8);
+  transition: .3s;
+}
+
+.nav {
+  height: 100%;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+.logo {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  font-family: 'Manrope', sans-serif;
+  font-size: 20px;
+  font-weight: 800;
+  letter-spacing: -.8px;
+}
+
+.logo-icon {
+  width: 39px;
+  height: 39px;
+  display: grid;
+  place-items: center;
+  background: var(--purple);
+  color: white;
+  border-radius: 12px;
+  font-size: 23px;
+  font-weight: 800;
+}
+
+.logo small {
+  display: block;
+  color: var(--purple);
+  font-size: 9px;
+  letter-spacing: 2.5px;
+  line-height: 1.2;
+}
+
+.nav-links {
+  display: flex;
+  align-items: center;
+  gap: 30px;
+  list-style: none;
+}
+
+.nav-links a {
+  font-size: 13px;
+  font-weight: 700;
+  color: #514b5e;
+  transition: .3s;
+}
+
+.nav-links a:hover {
+  color: var(--purple);
+}
+
+.btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 9px;
+  background: var(--purple);
+  color: white;
+  padding: 14px 24px;
+  border-radius: 8px;
+  font-weight: 700;
+  font-size: 14px;
+  border: 1px solid var(--purple);
+  transition: .3s;
+  cursor: pointer;
+}
+
+.btn:hover {
+  background: var(--purple-dark);
+  transform: translateY(-3px);
+  box-shadow: 0 10px 25px rgba(113,56,219,.2);
+}
+
+.btn-outline {
+  color: var(--purple);
+  background: white;
+  border-color: var(--border);
+}
+
+.btn-outline:hover {
+  color: white;
+}
+
+.menu-toggle {
+  display: none;
+  border: 0;
+  background: var(--purple-light);
+  color: var(--purple);
+  border-radius: 8px;
+  width: 42px;
+  height: 42px;
+  font-size: 23px;
+  cursor: pointer;
+}
+
+/* HERO */
+
+.hero {
+  min-height: 740px;
+  padding: 155px 0 85px;
+  display: flex;
+  align-items: center;
+  background:
+    radial-gradient(circle at 90% 15%, #eee5ff 0, transparent 30%),
+    radial-gradient(circle at 5% 90%, #f8f2ff 0, transparent 30%),
+    white;
+}
+
+.hero-grid {
+  display: grid;
+  grid-template-columns: 1.05fr .95fr;
+  align-items: center;
+  gap: 65px;
+}
+
+.hero-label {
+  color: var(--purple);
+  font-size: 12px;
+  font-weight: 800;
+  letter-spacing: 2px;
+  text-transform: uppercase;
+  display: inline-flex;
+  align-items: center;
+  gap: 10px;
+  margin-bottom: 24px;
+}
+
+.hero-label:before {
+  content: "";
+  width: 27px;
+  height: 2px;
+  background: var(--purple);
+}
+
+.hero h1 {
+  font-family: 'Manrope', sans-serif;
+  font-size: clamp(42px, 5.7vw, 68px);
+  font-weight: 800;
+  line-height: 1.12;
+  letter-spacing: -3px;
+}
+
+.hero h1 span {
+  color: var(--purple);
+}
+
+.hero-text {
+  color: var(--text);
+  font-size: 16px;
+  max-width: 500px;
+  margin: 24px 0 30px;
+}
+
+.hero-buttons {
+  display: flex;
+  gap: 13px;
+  flex-wrap: wrap;
+}
+
+.hero-note {
+  margin-top: 32px;
+  font-size: 12px;
+  color: #777180;
+}
+
+.hero-visual {
+  position: relative;
+}
+
+.hero-image {
+  height: 475px;
+  border-radius: 22px;
+  overflow: hidden;
+  box-shadow: 0 25px 60px rgba(55,25,95,.15);
+}
+
+.hero-image img {
+  height: 100%;
+  object-position: center;
+}
+
+.float-card {
+  position: absolute;
+  background: white;
+  padding: 18px;
+  border-radius: 13px;
+  box-shadow: var(--shadow);
+  display: flex;
+  align-items: center;
+  gap: 13px;
+}
+
+.float-card.one {
+  bottom: 35px;
+  left: -35px;
+}
+
+.float-card.two {
+  top: 35px;
+  right: -25px;
+}
+
+.float-icon {
+  width: 43px;
+  height: 43px;
+  display: grid;
+  place-items: center;
+  border-radius: 11px;
+  color: var(--purple);
+  background: var(--purple-light);
+  font-size: 21px;
+}
+
+.float-card strong {
+  display: block;
+  font-size: 13px;
+}
+
+.float-card small {
+  font-size: 11px;
+  color: var(--text);
+}
+
+/* TRUST STRIP */
+
+.trust-strip {
+  background: var(--dark);
+  padding: 24px 0;
+  color: white;
+}
+
+.trust-inner {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 20px;
+  flex-wrap: wrap;
+}
+
+.trust-inner span {
+  font-size: 12px;
+  color: #d4cce4;
+  font-weight: 600;
+}
+
+.trust-inner strong {
+  color: white;
+  font-size: 14px;
+}
+
+/* ABOUT */
+
+.about-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  align-items: center;
+  gap: 75px;
+}
+
+.about-image {
+  position: relative;
+  height: 460px;
+}
+
+.about-image img {
+  height: 100%;
+  border-radius: 18px;
+}
+
+.about-caption {
+  position: absolute;
+  bottom: 25px;
+  right: -25px;
+  padding: 20px 25px;
+  background: var(--purple);
+  color: white;
+  border-radius: 12px;
+  font-weight: 700;
+  max-width: 230px;
+  font-size: 14px;
+}
+
+.about-content p {
+  color: var(--text);
+  margin: 20px 0;
+}
+
+.check-list {
+  list-style: none;
+  margin: 22px 0 30px;
+}
+
+.check-list li {
+  margin: 13px 0;
+  font-size: 14px;
+  font-weight: 600;
+}
+
+.check-list li span {
+  color: var(--purple);
+  margin-right: 10px;
+}
+
+/* SERVICES */
+
+.services {
+  background: var(--bg);
+}
+
+.center-heading {
+  text-align: center;
+  max-width: 650px;
+  margin: 0 auto 48px;
+}
+
+.center-heading .section-description {
+  margin-left: auto;
+  margin-right: auto;
+}
+
+.service-grid {
+  display: grid;
+  grid-template-columns: repeat(3,1fr);
+  gap: 24px;
+}
+
+.service-card {
+  background: white;
+  border: 1px solid var(--border);
+  border-radius: 16px;
+  padding: 32px 27px;
+  transition: .3s;
+}
+
+.service-card:hover {
+  transform: translateY(-9px);
+  box-shadow: var(--shadow);
+  border-color: #d6c5fa;
+}
+
+.service-icon {
+  width: 59px;
+  height: 59px;
+  display: grid;
+  place-items: center;
+  border-radius: 15px;
+  background: var(--purple-light);
+  color: var(--purple);
+  font-size: 27px;
+  margin-bottom: 23px;
+}
+
+.service-card h3 {
+  font-family: 'Manrope',sans-serif;
+  font-size: 20px;
+  margin-bottom: 12px;
+}
+
+.service-card p {
+  color: var(--text);
+  font-size: 13px;
+  margin-bottom: 20px;
+}
+
+.service-card a {
+  color: var(--purple);
+  font-size: 13px;
+  font-weight: 800;
+}
+
+/* PROCESS */
+
+.process-grid {
+  display: grid;
+  grid-template-columns: repeat(4,1fr);
+  gap: 22px;
+  margin-top: 45px;
+}
+
+.process-item {
+  padding: 25px;
+  border-left: 2px solid #e4d8fb;
+}
+
+.process-number {
+  color: var(--purple);
+  font-family: 'Manrope',sans-serif;
+  font-size: 31px;
+  font-weight: 800;
+}
+
+.process-item h3 {
+  font-size: 16px;
+  margin: 10px 0;
+}
+
+.process-item p {
+  font-size: 13px;
+  color: var(--text);
+}
+
+/* PORTFOLIO */
+
+.portfolio {
+  background: var(--bg);
+}
+
+.portfolio-grid {
+  display: grid;
+  grid-template-columns: repeat(3,1fr);
+  gap: 23px;
+  margin-top: 42px;
+}
+
+.project-card {
+  background: white;
+  border-radius: 15px;
+  overflow: hidden;
+  border: 1px solid var(--border);
+  transition: .3s;
+}
+
+.project-card:hover {
+  transform: translateY(-7px);
+  box-shadow: var(--shadow);
+}
+
+.project-image {
+  height: 235px;
+  overflow: hidden;
+  background: var(--purple-light);
+}
+
+.project-image img {
+  height: 100%;
+  transition: .5s;
+}
+
+.project-card:hover .project-image img {
+  transform: scale(1.07);
+}
+
+.project-info {
+  padding: 22px;
+}
+
+.project-info small {
+  color: var(--purple);
+  font-weight: 800;
+  text-transform: uppercase;
+  font-size: 10px;
+  letter-spacing: 1px;
+}
+
+.project-info h3 {
+  margin-top: 8px;
+  font-size: 17px;
+}
+
+.project-info p {
+  font-size: 12px;
+  color: var(--text);
+  margin-top: 7px;
+}
+
+/* WHY US */
+
+.why-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 60px;
+  align-items: center;
+}
+
+.why-image {
+  height: 470px;
+  border-radius: 18px;
+  overflow: hidden;
+}
+
+.why-image img {
+  height: 100%;
+}
+
+.feature-list {
+  display: grid;
+  gap: 24px;
+  margin-top: 30px;
+}
+
+.feature {
+  display: flex;
+  gap: 17px;
+}
+
+.feature-icon {
+  flex-shrink: 0;
+  width: 47px;
+  height: 47px;
+  display: grid;
+  place-items: center;
+  border-radius: 12px;
+  background: var(--purple-light);
+  color: var(--purple);
+  font-size: 21px;
+}
+
+.feature h3 {
+  font-size: 16px;
+  margin-bottom: 5px;
+}
+
+.feature p {
+  color: var(--text);
+  font-size: 13px;
+}
+
+/* CTA */
+
+.cta {
+  padding: 75px 0;
+  background: var(--purple);
+  color: white;
+  text-align: center;
+}
+
+.cta h2 {
+  font-family: 'Manrope',sans-serif;
+  font-size: clamp(30px,4vw,44px);
+  line-height: 1.2;
+}
+
+.cta p {
+  color: #eee4ff;
+  max-width: 570px;
+  margin: 17px auto 27px;
+  font-size: 14px;
+}
+
+.cta .btn {
+  background: white;
+  color: var(--purple);
+  border-color: white;
+}
+
+/* CONTACT */
+
+.contact-grid {
+  display: grid;
+  grid-template-columns: .8fr 1.2fr;
+  gap: 60px;
+}
+
+.contact-details {
+  margin-top: 28px;
+  display: grid;
+  gap: 22px;
+}
+
+.contact-detail {
+  display: flex;
+  gap: 14px;
+  align-items: center;
+}
+
+.contact-detail .feature-icon {
+  width: 45px;
+  height: 45px;
+}
+
+.contact-detail strong {
+  display: block;
+  font-size: 13px;
+}
+
+.contact-detail small {
+  color: var(--text);
+  font-size: 12px;
+}
+
+.contact-form {
+  padding: 32px;
+  border: 1px solid var(--border);
+  border-radius: 16px;
+  box-shadow: var(--shadow);
+}
+
+.form-row {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 16px;
+}
+
+.form-group {
+  margin-bottom: 18px;
+}
+
+.form-group label {
+  display: block;
+  font-size: 12px;
+  font-weight: 700;
+  margin-bottom: 7px;
+}
+
+.form-group input,
+.form-group select,
+.form-group textarea {
+  width: 100%;
+  padding: 13px;
+  border: 1px solid var(--border);
+  border-radius: 8px;
+  outline: none;
+  background: #fdfcff;
+  font-size: 13px;
+}
+
+.form-group input:focus,
+.form-group select:focus,
+.form-group textarea:focus {
+  border-color: var(--purple);
+}
+
+.form-group textarea {
+  min-height: 125px;
+  resize: vertical;
+}
+
+.contact-form button {
+  width: 100%;
+}
+
+/* FOOTER */
+
+footer {
+  background: #171323;
+  color: white;
+  padding: 65px 0 25px;
+}
+
+.footer-grid {
+  display: grid;
+  grid-template-columns: 1.5fr 1fr 1fr 1fr;
+  gap: 35px;
+  padding-bottom: 45px;
+}
+
+.footer-brand p {
+  color: #b8b0c8;
+  font-size: 13px;
+  max-width: 270px;
+  margin-top: 18px;
+}
+
+footer h4 {
+  margin-bottom: 18px;
+  font-size: 14px;
+}
+
+footer ul {
+  list-style: none;
+}
+
+footer li {
+  margin-bottom: 12px;
+}
+
+footer li a, footer li {
+  color: #b8b0c8;
+  font-size: 12px;
+}
+
+footer a:hover {
+  color: white;
+}
+
+.footer-bottom {
+  border-top: 1px solid #383044;
+  padding-top: 23px;
+  display: flex;
+  justify-content: space-between;
+  gap: 15px;
+  color: #a69caf;
+  font-size: 11px;
+}
+
+/* WHATSAPP */
+
+.whatsapp {
+  position: fixed;
+  right: 23px;
+  bottom: 22px;
+  z-index: 999;
+  width: 55px;
+  height: 55px;
+  border-radius: 50%;
+  display: grid;
+  place-items: center;
+  background: #20c76a;
+  color: white;
+  font-size: 26px;
+  box-shadow: 0 7px 22px rgba(0,0,0,.2);
+  transition: .3s;
+}
+
+.whatsapp:hover {
+  transform: scale(1.1);
+}
+
+/* ANIMATIONS */
+
+.reveal {
+  opacity: 0;
+  transform: translateY(25px);
+  transition: opacity .7s ease, transform .7s ease;
+}
+
+.reveal.show {
+  opacity: 1;
+  transform: translateY(0);
+}
+
+/* RESPONSIVE */
+
+@media(max-width: 900px) {
+  .nav-links {
+    gap: 16px;
+  }
+
+  .hero-grid {
+    gap: 35px;
+  }
+
+  .hero-image {
+    height: 390px;
+  }
+
+  .service-grid, .portfolio-grid {
+    grid-template-columns: repeat(2,1fr);
+  }
+
+  .process-grid {
+    grid-template-columns: repeat(2,1fr);
+  }
+
+  .footer-grid {
+    grid-template-columns: repeat(2,1fr);
+  }
+}
+
+@media(max-width: 700px) {
+  header {
+    height: 72px;
+  }
+
+  .logo {
+    font-size: 17px;
+  }
+
+  .menu-toggle {
+    display: block;
+  }
+
+  .nav-links {
+    position: absolute;
+    top: 72px;
+    left: 0;
+    width: 100%;
+    background: white;
+    padding: 20px 5%;
+    display: none;
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 20px;
+    border-bottom: 1px solid var(--border);
+    box-shadow: var(--shadow);
+  }
+
+  .nav-links.active {
+    display: flex;
+  }
+
+  .nav-cta {
+    display: none;
+  }
+
+  .hero {
+    padding: 125px 0 75px;
+    min-height: auto;
+  }
+
+  .hero-grid, .about-grid, .why-grid, .contact-grid {
+    grid-template-columns: 1fr;
+    gap: 40px;
+  }
+
+  .hero h1 {
+    font-size: 46px;
+    letter-spacing: -2px;
+  }
+
+  .hero-image {
+    height: 360px;
+  }
+
+  .float-card.one {
+    left: -5px;
+  }
+
+  .float-card.two {
+    right: -5px;
+  }
+
+  .section {
+    padding: 75px 0;
+  }
+
+  .about-image, .why-image {
+    height: 350px;
+  }
+
+  .about-caption {
+    right: 10px;
+  }
+
+  .service-grid, .portfolio-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .process-grid {
+    grid-template-columns: 1fr 1fr;
+  }
+
+  .contact-form {
+    padding: 22px;
+  }
+
+  .form-row {
+    grid-template-columns: 1fr;
+    gap: 0;
+  }
+
+  .footer-grid {
+    grid-template-columns: 1fr 1fr;
+    gap: 30px 20px;
+  }
+
+  .footer-bottom {
+    flex-direction: column;
+  }
+}
+
+@media(max-width: 380px) {
+  .hero h1 {
+    font-size: 39px;
+  }
+
+  .process-grid, .footer-grid {
+    grid-template-columns: 1fr;
+  }
+}
+
+@media(prefers-reduced-motion: reduce) {
+  *, *::before, *::after {
+    scroll-behavior: auto !important;
+    transition-duration: .01ms !important;
+    animation-duration: .01ms !important;
+  }
+
+  .reveal {
+    opacity: 1;
+    transform: none;
+  }
+}
+</style>
+</head>
+
+<body>
+
+<header>
+  <div class="container nav">
+
+    <a href="#home" class="logo">
+      <span class="logo-icon">V</span>
+      <span>
+        VORTEX
+        <small>GLOBAL SERVICES</small>
+      </span>
+    </a>
+
+    <button class="menu-toggle" id="menuToggle"
+      aria-label="Open navigation" aria-expanded="false">
+      ☰
+    </button>
+
+    <ul class="nav-links" id="navLinks">
+      <li><a href="#home">Home</a></li>
+      <li><a href="#about">About Us</a></li>
+      <li><a href="#services">Services</a></li>
+      <li><a href="#portfolio">Portfolio</a></li>
+      <li><a href="#contact">Contact</a></li>
+    </ul>
+
+    <a href="#contact" class="btn nav-cta">Let's Talk ↗</a>
+
+  </div>
+</header>
+
+<main>
+
+<!-- HERO -->
+
+<section class="hero" id="home">
+  <div class="container hero-grid">
+
+    <div class="hero-content reveal">
+      <div class="hero-label">Your Digital Growth Partner</div>
+
+      <h1>
+        We Build Brands.
+        <span>We Create Impact.</span>
+      </h1>
+
+      <p class="hero-text">
+        Welcome to Vortex Global Services. We help businesses
+        stand out, connect with their audience and grow through
+        innovative digital solutions and creative experiences.
+      </p>
+
+      <div class="hero-buttons">
+        <a href="#services" class="btn">Explore Our Services →</a>
+        <a href="#portfolio" class="btn btn-outline">View Our Work</a>
+      </div>
+
+      <p class="hero-note">
+        Website Design &nbsp; • &nbsp; Video Production
+        &nbsp; • &nbsp; Digital Marketing
+      </p>
+    </div>
+
+    <div class="hero-visual reveal">
+
+      <div class="hero-image">
+        <img
+          src="https://images.unsplash.com/photo-1497366754035-f200968a6e72?auto=format&fit=crop&w=1000&q=85"
+          alt="Modern creative digital agency workspace">
+      </div>
+
+      <div class="float-card one">
+        <div class="float-icon">✦</div>
+        <div>
+          <strong>Creative Solutions</strong>
+          <small>Ideas that move brands forward</small>
+        </div>
+      </div>
+
+      <div class="float-card two">
+        <div class="float-icon">↗</div>
+        <div>
+          <strong>Digital Growth</strong>
+          <small>Build. Connect. Grow.</small>
+        </div>
+      </div>
+
+    </div>
+
+  </div>
+</section>
+
+<!-- INTRO STRIP -->
+
+<section class="trust-strip">
+  <div class="container trust-inner">
+    <strong>CREATIVITY MEETS TECHNOLOGY</strong>
+    <span>Website Design</span>
+    <span>Video Production</span>
+    <span>Digital Marketing</span>
+    <span>Brand Growth</span>
+  </div>
+</section>
+
+<!-- ABOUT -->
+
+<section class="section" id="about">
+  <div class="container about-grid">
+
+    <div class="about-image reveal">
+      <img
+        src="https://images.unsplash.com/photo-1521737711867-e3b97375f902?auto=format&fit=crop&w=1000&q=85"
+        alt="Creative team collaborating on a project">
+
+      <div class="about-caption">
+        Turning creative ideas into meaningful digital experiences.
+      </div>
+    </div>
+
+    <div class="about-content reveal">
+      <span class="section-tag">Who We Are</span>
+
+      <h2 class="section-heading">
+        Creativity That Drives
+        <span class="purple">Business Growth.</span>
+      </h2>
+
+      <p>
+        Vortex Global Services is a digital creative and marketing
+        company dedicated to helping businesses build a powerful
+        online presence.
+      </p>
+
+      <p>
+        We combine creativity, technology and strategic thinking
+        to deliver digital experiences that help brands communicate
+        effectively and reach their goals.
+      </p>
+
+      <ul class="check-list">
+        <li><span>✦</span> Creative and professional solutions</li>
+        <li><span>✦</span> Modern digital experiences</li>
+        <li><span>✦</span> Business-focused strategies</li>
+        <li><span>✦</span> Commitment to quality and excellence</li>
+      </ul>
+
+      <a href="#contact" class="btn">Work With Us →</a>
+    </div>
+
+  </div>
+</section>
+
+<!-- SERVICES -->
+
+<section class="section services" id="services">
+  <div class="container">
+
+    <div class="center-heading reveal">
+      <span class="section-tag">What We Do</span>
+      <h2 class="section-heading">
+        Digital Solutions For
+        <span class="purple">Modern Businesses.</span>
+      </h2>
+      <p class="section-description">
+        Everything your brand needs to establish its presence,
+        communicate its message and grow in the digital world.
+      </p>
+    </div>
+
+    <div class="service-grid">
+
+      <div class="service-card reveal">
+        <div class="service-icon">⌘</div>
+        <h3>Website Design</h3>
+        <p>
+          We design modern, responsive and professional websites
+          that showcase your business and turn visitors into customers.
+        </p>
+        <a href="#contact">Get Started →</a>
+      </div>
+
+      <div class="service-card reveal">
+        <div class="service-icon">▶</div>
+        <h3>Video Production</h3>
+        <p>
+          From promotional videos to event coverage and creative
+          content, we bring your brand story to life through visuals.
+        </p>
+        <a href="#contact">Get Started →</a>
+      </div>
+
+      <div class="service-card reveal">
+        <div class="service-icon">↗</div>
+        <h3>Digital Marketing</h3>
+        <p>
+          We help businesses reach their target audiences through
+          social media marketing, online advertising and digital campaigns.
+        </p>
+        <a href="#contact">Get Started →</a>
+      </div>
+
+      <div class="service-card reveal">
+        <div class="service-icon">✧</div>
+        <h3>Graphic Design</h3>
+        <p>
+          Professional visual identities, promotional flyers,
+          advertising graphics and designs that make your brand memorable.
+        </p>
+        <a href="#contact">Get Started →</a>
+      </div>
+
+      <div class="service-card reveal">
+        <div class="service-icon">◎</div>
+        <h3>Social Media Management</h3>
+        <p>
+          We help businesses maintain a consistent online presence
+          through content creation, page management and engagement.
+        </p>
+        <a href="#contact">Get Started →</a>
+      </div>
+
+      <div class="service-card reveal">
+        <div class="service-icon">✦</div>
+        <h3>Brand Promotion</h3>
+        <p>
+          Strategic promotional campaigns designed to increase
+          brand awareness, improve visibility and connect with customers.
+        </p>
+        <a href="#contact">Get Started →</a>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+<!-- PROCESS -->
+
+<section class="section">
+  <div class="container">
+
+    <div class="center-heading reveal">
+      <span class="section-tag">Our Approach</span>
+      <h2 class="section-heading">
+        How We Bring Your
+        <span class="purple">Ideas To Life.</span>
+      </h2>
+      <p class="section-description">
+        A simple, collaborative process designed to deliver
+        quality results.
+      </p>
+    </div>
+
+    <div class="process-grid">
+
+      <div class="process-item reveal">
+        <div class="process-number">01</div>
+        <h3>Discover</h3>
+        <p>We understand your business, vision and objectives.</p>
+      </div>
+
+      <div class="process-item reveal">
+        <div class="process-number">02</div>
+        <h3>Strategize</h3>
+        <p>We develop the right creative and digital strategy.</p>
+      </div>
+
+      <div class="process-item reveal">
+        <div class="process-number">03</div>
+        <h3>Create</h3>
+        <p>We turn ideas into professional digital experiences.</p>
+      </div>
+
+      <div class="process-item reveal">
+        <div class="process-number">04</div>
+        <h3>Deliver</h3>
+        <p>We present your project and support your next steps.</p>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+<!-- PORTFOLIO -->
+
+<section class="section portfolio" id="portfolio">
+  <div class="container">
+
+    <div class="center-heading reveal">
+      <span class="section-tag">Our Portfolio</span>
+      <h2 class="section-heading">
+        Creative Work.
+        <span class="purple">Powerful Possibilities.</span>
+      </h2>
+      <p class="section-description">
+        A preview of the creative and digital projects
+        Vortex Global Services can deliver.
+      </p>
+    </div>
+
+    <div class="portfolio-grid">
+
+      <div class="project-card reveal">
+        <div class="project-image">
+          <img
+            src="https://images.unsplash.com/photo-1460925895917-afdab827c52f?auto=format&fit=crop&w=800&q=85"
+            alt="Website design project preview">
+        </div>
+        <div class="project-info">
+          <small>Website Design</small>
+          <h3>Business Website Concept</h3>
+          <p>Modern web experiences for businesses and brands.</p>
+        </div>
+      </div>
+
+      <div class="project-card reveal">
+        <div class="project-image">
+          <img
+            src="https://images.unsplash.com/photo-1492619375914-88005aa9e8fb?auto=format&fit=crop&w=800&q=85"
+            alt="Professional video production equipment">
+        </div>
+        <div class="project-info">
+          <small>Video Production</small>
+          <h3>Creative Visual Production</h3>
+          <p>Visual storytelling and professional video content.</p>
+        </div>
+      </div>
+
+      <div class="project-card reveal">
+        <div class="project-image">
+          <img
+            src="https://images.unsplash.com/photo-1611162617474-5b21e879e113?auto=format&fit=crop&w=800&q=85"
+            alt="Social media marketing concept">
+        </div>
+        <div class="project-info">
+          <small>Digital Marketing</small>
+          <h3>Social Media Campaign</h3>
+          <p>Creative digital campaigns and brand promotion.</p>
+        </div>
+      </div>
+
+      <div class="project-card reveal">
+        <div class="project-image">
+          <img
+            src="https://images.unsplash.com/photo-1541701494587-cb58502866ab?auto=format&fit=crop&w=800&q=85"
+            alt="Creative graphic design artwork">
+        </div>
+        <div class="project-info">
+          <small>Graphic Design</small>
+          <h3>Visual Brand Identity</h3>
+          <p>Eye-catching visual concepts for modern brands.</p>
+        </div>
+      </div>
+
+      <div class="project-card reveal">
+        <div class="project-image">
+          <img
+            src="https://images.unsplash.com/photo-1558655146-d09347e92766?auto=format&fit=crop&w=800&q=85"
+            alt="Brand identity design concept">
+        </div>
+        <div class="project-info">
+          <small>Branding</small>
+          <h3>Brand Identity Concept</h3>
+          <p>Creative branding that communicates your vision.</p>
+        </div>
+      </div>
+
+      <div class="project-card reveal">
+        <div class="project-image">
+          <img
+            src="https://images.unsplash.com/photo-1552664730-d307ca884978?auto=format&fit=crop&w=800&q=85"
+            alt="Creative team planning a marketing campaign">
+        </div>
+        <div class="project-info">
+          <small>Digital Strategy</small>
+          <h3>Marketing Strategy Concept</h3>
+          <p>Strategic ideas to improve business visibility.</p>
+        </div>
+      </div>
+
+    </div>
+
+    <p style="text-align:center;color:#81798c;font-size:11px;margin-top:22px">
+      Portfolio images are illustrative previews. Replace with actual client projects as they become available.
+    </p>
+
+  </div>
+</section>
+
+<!-- WHY CHOOSE US -->
+
+<section class="section">
+  <div class="container why-grid">
+
+    <div class="why-image reveal">
+      <img
+        src="https://images.unsplash.com/photo-1552664730-d307ca884978?auto=format&fit=crop&w=1000&q=85"
+        alt="Creative professionals collaborating">
+    </div>
+
+    <div class="reveal">
+      <span class="section-tag">Why Vortex?</span>
+      <h2 class="section-heading">
+        Your Vision.
+        <span class="purple">Our Creativity.</span>
+        One Powerful Partnership.
+      </h2>
+
+      <p class="section-description">
+        We believe every business deserves a strong digital presence.
+        Our focus is on delivering creative solutions that communicate
+        your value and support your business objectives.
+      </p>
+
+      <div class="feature-list">
+
+        <div class="feature">
+          <div class="feature-icon">✦</div>
+          <div>
+            <h3>Creative Excellence</h3>
+            <p>We approach every project with fresh ideas and attention to detail.</p>
+          </div>
+        </div>
+
+        <div class="feature">
+          <div class="feature-icon">◈</div>
+          <div>
+            <h3>Modern Technology</h3>
+            <p>We embrace modern tools and techniques to deliver quality work.</p>
+          </div>
+        </div>
+
+        <div class="feature">
+          <div class="feature-icon">◎</div>
+          <div>
+            <h3>Client-Focused Approach</h3>
+            <p>Your goals and satisfaction remain central to our process.</p>
+          </div>
+        </div>
+
+        <div class="feature">
+          <div class="feature-icon">↗</div>
+          <div>
+            <h3>Growth Mindset</h3>
+            <p>We create solutions with your brand's future in mind.</p>
+          </div>
+        </div>
+
+      </div>
+    </div>
+
+  </div>
+</section>
+
+<!-- CALL TO ACTION -->
+
+<section class="cta">
+  <div class="container reveal">
+    <h2>Ready To Take Your Brand Further?</h2>
+    <p>
+      Let's discuss your next website, video production or
+      digital marketing project. Your next big idea starts here.
+    </p>
+    <a href="#contact" class="btn">Start Your Project ↗</a>
+  </div>
+</section>
+
+<!-- CONTACT -->
+
+<section class="section" id="contact">
+  <div class="container contact-grid">
+
+    <div class="reveal">
+      <span class="section-tag">Get In Touch</span>
+
+      <h2 class="section-heading">
+        Let's Create Something
+        <span class="purple">Amazing Together.</span>
+      </h2>
+
+      <p class="section-description">
+        Have a project in mind? Tell us what you need.
+        Our team would love to hear from you.
+      </p>
+
+      <div class="contact-details">
+
+        <div class="contact-detail">
+          <div class="feature-icon">✉</div>
+          <div>
+            <strong>Email Address</strong>
+            <small>YOUR_EMAIL_ADDRESS</small>
+          </div>
+        </div>
+
+        <div class="contact-detail">
+          <div class="feature-icon">☎</div>
+          <div>
+            <strong>Phone / WhatsApp</strong>
+            <small>YOUR_PHONE_NUMBER</small>
+          </div>
+        </div>
+
+        <div class="contact-detail">
+          <div class="feature-icon">⌖</div>
+          <div>
+            <strong>Our Location</strong>
+            <small>YOUR BUSINESS LOCATION</small>
+          </div>
+        </div>
+
+      </div>
+    </div>
+
+    <form class="contact-form reveal" id="contactForm">
+
+      <div class="form-row">
+        <div class="form-group">
+          <label for="name">Your Name</label>
+          <input type="text" id="name" required placeholder="Enter your name">
+        </div>
+
+        <div class="form-group">
+          <label for="email">Email Address</label>
+          <input type="email" id="email" required placeholder="Enter your email">
+        </div>
+      </div>
+
+      <div class="form-group">
+        <label for="service">Service Required</label>
+        <select id="service" required>
+          <option value="">Select a service</option>
+          <option>Website Design</option>
+          <option>Video Production</option>
+          <option>Digital Marketing</option>
+          <option>Graphic Design</option>
+          <option>Social Media Management</option>
+          <option>Brand Promotion</option>
+          <option>Other</option>
+        </select>
+      </div>
+
+      <div class="form-group">
+        <label for="message">Tell Us About Your Project</label>
+        <textarea id="message" required placeholder="Describe your project and what you have in mind..."></textarea>
+      </div>
+
+      <button type="submit" class="btn">Send Project Enquiry →</button>
+
+      <p id="formMessage" style="font-size:12px;margin-top:14px;color:#7138db"></p>
+
+    </form>
+
+  </div>
+</section>
+
+</main>
+
+<!-- FOOTER -->
+
+<footer>
+  <div class="container">
+
+    <div class="footer-grid">
+
+      <div class="footer-brand">
+        <a href="#home" class="logo">
+          <span class="logo-icon">V</span>
+          <span>
+            VORTEX
+            <small>GLOBAL SERVICES</small>
+          </span>
+        </a>
+
+        <p>
+          Empowering businesses through creativity,
+          technology and innovative digital solutions.
+        </p>
+      </div>
+
+      <div>
+        <h4>Quick Links</h4>
+        <ul>
+          <li><a href="#home">Home</a></li>
+          <li><a href="#about">About Us</a></li>
+          <li><a href="#services">Our Services</a></li>
+          <li><a href="#portfolio">Portfolio</a></li>
+          <li><a href="#contact">Contact</a></li>
+        </ul>
+      </div>
+
+      <div>
+        <h4>Our Services</h4>
+        <ul>
+          <li><a href="#services">Website Design</a></li>
+          <li><a href="#services">Video Production</a></li>
+          <li><a href="#services">Digital Marketing</a></li>
+          <li><a href="#services">Graphic Design</a></li>
+          <li><a href="#services">Brand Promotion</a></li>
+        </ul>
+      </div>
+
+      <div>
+        <h4>Get In Touch</h4>
+        <ul>
+          <li><a href="#contact">Contact Our Team</a></li>
+          <li><a href="#contact">Request A Quote</a></li>
+          <li><a href="#contact">Start A Project</a></li>
+        </ul>
+      </div>
+
+    </div>
+
+    <div class="footer-bottom">
+      <span>© <span id="year"></span> Vortex Global Services. All rights reserved.</span>
+      <span>Creativity. Technology. Growth.</span>
+    </div>
+
+  </div>
+</footer>
+
+<!-- WHATSAPP FLOATING BUTTON -->
+
+<a href="https://wa.me/YOUR_PHONE_NUMBER"
+   class="whatsapp"
+   target="_blank"
+   rel="noopener"
+   aria-label="Chat with us on WhatsApp">◉</a>
+
+<script>
+
+// MOBILE NAVIGATION
+
+const menuToggle = document.getElementById("menuToggle");
+const navLinks = document.getElementById("navLinks");
+
+menuToggle.addEventListener("click", () => {
+  const isOpen = navLinks.classList.toggle("active");
+  menuToggle.setAttribute("aria-expanded", isOpen);
+  menuToggle.textContent = isOpen ? "✕" : "☰";
+});
+
+document.querySelectorAll(".nav-links a").forEach(link => {
+  link.addEventListener("click", () => {
+    navLinks.classList.remove("active");
+    menuToggle.setAttribute("aria-expanded", "false");
+    menuToggle.textContent = "☰";
+  });
+});
+
+// HEADER SCROLL EFFECT
+
+window.addEventListener("scroll", () => {
+  document.querySelector("header").style.boxShadow =
+    window.scrollY > 30
+      ? "0 5px 25px rgba(0,0,0,.06)"
+      : "none";
+});
+
+// SCROLL ANIMATIONS
+
+const observer = new IntersectionObserver((entries) => {
+  entries.forEach(entry => {
+    if (entry.isIntersecting) {
+      entry.target.classList.add("show");
+      observer.unobserve(entry.target);
+    }
+  });
+}, { threshold: 0.12 });
+
+document.querySelectorAll(".reveal").forEach(element => {
+  observer.observe(element);
+});
+
+// FOOTER YEAR
+
+document.getElementById("year").textContent =
+  new Date().getFullYear();
+
+// CONTACT FORM
+
+document.getElementById("contactForm").addEventListener("submit", function(e) {
+  e.preventDefault();
+
+  const name = document.getElementById("name").value.trim();
+  const email = document.getElementById("email").value.trim();
+  const service = document.getElementById("service").value;
+  const message = document.getElementById("message").value.trim();
+
+  if (!name || !email || !service || !message) {
+    alert("Please complete all fields.");
+    return;
+  }
+
+  // Replace this with your actual business email.
+  const businessEmail = "YOUR_EMAIL_ADDRESS";
+
+  if (businessEmail === "YOUR_EMAIL_ADDRESS") {
+    document.getElementById("formMessage").textContent =
+      "Please configure your business email in the website code before receiving enquiries.";
+    return;
+  }
+
+  const subject = encodeURIComponent("New Project Enquiry - " + service);
+  const body = encodeURIComponent(
+    "Name: " + name +
+    "\nEmail: " + email +
+    "\nService: " + service +
+    "\nProject Details: " + message
+  );
+
+  window.location.href =
+    "mailto:" + businessEmail +
+    "?subject=" + subject +
+    "&body=" + body;
+});
+
+</script>
+
+</body>
+</html>
